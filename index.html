@@ -1,0 +1,35 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Daily Goals Pro</title>
+<link rel="manifest" href="manifest.json">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="app">
+<header>
+<h1>🎯 Daily Goals</h1>
+<span id="streak">🔥 0 day streak</span>
+</header>
+
+<div class="progress">
+<div id="bar"></div>
+</div>
+
+<input id="goalInput" placeholder="Enter today's goal">
+<button onclick="addGoal()">Add Goal</button>
+
+<ul id="list"></ul>
+</div>
+
+<script src="app.js"></script>
+<script>
+if ('serviceWorker' in navigator) {
+ navigator.serviceWorker.register('sw.js');
+}
+</script>
+</body>
+</html>

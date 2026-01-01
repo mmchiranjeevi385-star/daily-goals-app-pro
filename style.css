@@ -1,0 +1,61 @@
+
+body{
+font-family:Segoe UI,system-ui;
+background:linear-gradient(135deg,#667eea,#764ba2);
+display:flex;
+justify-content:center;
+align-items:center;
+min-height:100vh;
+}
+.app{
+background:#fff;
+width:100%;
+max-width:420px;
+padding:20px;
+border-radius:18px;
+box-shadow:0 20px 40px rgba(0,0,0,.25);
+}
+header{
+display:flex;
+justify-content:space-between;
+align-items:center;
+margin-bottom:15px;
+}
+input,button{
+width:100%;
+padding:12px;
+margin:6px 0;
+border-radius:12px;
+border:1px solid #ddd;
+}
+button{
+background:#667eea;
+color:#fff;
+font-weight:600;
+border:none;
+}
+ul{list-style:none;padding:0}
+li{
+background:#f5f6fb;
+padding:12px;
+border-radius:12px;
+margin:8px 0;
+display:flex;
+justify-content:space-between;
+align-items:center;
+animation:fade .3s ease;
+}
+.progress{
+height:8px;
+background:#ddd;
+border-radius:10px;
+margin:10px 0;
+overflow:hidden;
+}
+#bar{
+height:100%;
+width:0%;
+background:#667eea;
+transition:.3s;
+}
+@keyframes fade{from{opacity:0;transform:translateY(5px)}to{opacity:1}}
